@@ -1,0 +1,19 @@
+{
+	"schemaVersion": 1,
+	"id": "climb-gloves",
+	"version": "${version}",
+	"name": "Climb Gloves",
+	"description": "Climbing gloves in your offhand let you scale walls.",
+	"authors": ["You"],
+	"license": "CC0-1.0",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["com.example.ExampleMod"]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
